@@ -28,10 +28,10 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-11-28T21:24:59Z",
-  "last_run_at_wib": "2026-11-29 04:24:59 WIB",
+  "last_run_at": "2026-11-28T22:16:25Z",
+  "last_run_at_wib": "2026-11-29 05:16:25 WIB",
   "cash": 186.4431334,
-  "equity": 179.35375287,
+  "equity": 179.20631924,
   "realized_pnl": -13.5568666,
   "positions": {
     "NEARUSDT": null,
@@ -361,18 +361,18 @@
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1795899600,
-    "INJUSDT": 1795899600,
-    "RENDERUSDT": 1795899600,
-    "FETUSDT": 1795899600,
-    "ARBUSDT": 1795899600
+    "NEARUSDT": 1795903200,
+    "INJUSDT": 1795903200,
+    "RENDERUSDT": 1795903200,
+    "FETUSDT": 1795903200,
+    "ARBUSDT": 1795903200
   },
   "last_prices": {
-    "NEARUSDT": 2.938,
-    "INJUSDT": 6.201,
-    "RENDERUSDT": 1.309,
-    "FETUSDT": 0.1225,
-    "ARBUSDT": 0.11023
+    "NEARUSDT": 2.936,
+    "INJUSDT": 6.19,
+    "RENDERUSDT": 1.308,
+    "FETUSDT": 0.1232,
+    "ARBUSDT": 0.11063
   },
   "errors": {},
   "events": [
