@@ -28,14 +28,28 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-11-29T08:00:21Z",
-  "last_run_at_wib": "2026-11-29 15:00:21 WIB",
+  "last_run_at": "2026-11-29T08:54:06Z",
+  "last_run_at_wib": "2026-11-29 15:54:06 WIB",
   "cash": 186.4431334,
-  "equity": 179.5011865,
+  "equity": 177.69036978,
   "realized_pnl": -13.5568666,
   "positions": {
     "NEARUSDT": null,
-    "INJUSDT": null,
+    "INJUSDT": {
+      "symbol": "INJUSDT",
+      "side": "long",
+      "entry": 6.061,
+      "qty": 32.99785513941594,
+      "notional": 200.0,
+      "entry_fee": 0.08,
+      "entry_time": 1795940100,
+      "entry_close_time": 1795940999999,
+      "entry_reason": "LL",
+      "tp": 6.151914999999999,
+      "pivot_time": 1795940100,
+      "pivot_price": 5.971,
+      "entry_rsi": 19.2093
+    },
     "RENDERUSDT": {
       "symbol": "RENDERUSDT",
       "side": "long",
@@ -51,7 +65,21 @@
       "pivot_price": 1.352,
       "entry_rsi": 29.5301
     },
-    "FETUSDT": null,
+    "FETUSDT": {
+      "symbol": "FETUSDT",
+      "side": "long",
+      "entry": 0.1205,
+      "qty": 1659.7510373443984,
+      "notional": 200.0,
+      "entry_fee": 0.08,
+      "entry_time": 1795940100,
+      "entry_close_time": 1795940999999,
+      "entry_reason": "LL",
+      "tp": 0.12230749999999999,
+      "pivot_time": 1795940100,
+      "pivot_price": 0.1187,
+      "entry_rsi": 28.8182
+    },
     "ARBUSDT": null
   },
   "trades": [
@@ -361,18 +389,18 @@
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1795938300,
-    "INJUSDT": 1795938300,
-    "RENDERUSDT": 1795938300,
-    "FETUSDT": 1795938300,
-    "ARBUSDT": 1795938300
+    "NEARUSDT": 1795941000,
+    "INJUSDT": 1795941000,
+    "RENDERUSDT": 1795941000,
+    "FETUSDT": 1795941000,
+    "ARBUSDT": 1795941000
   },
   "last_prices": {
-    "NEARUSDT": 2.935,
-    "INJUSDT": 6.131,
-    "RENDERUSDT": 1.31,
-    "FETUSDT": 0.1216,
-    "ARBUSDT": 0.1111
+    "NEARUSDT": 2.911,
+    "INJUSDT": 6.07,
+    "RENDERUSDT": 1.299,
+    "FETUSDT": 0.1204,
+    "ARBUSDT": 0.11031
   },
   "errors": {},
   "events": [
@@ -482,7 +510,11 @@
     "2026-11-29 06:04:19 WIB  SKIP long NEARUSDT LL RSI 52.83 not < 32",
     "2026-11-29 06:47:58 WIB  SKIP long ARBUSDT LL RSI 58.85 not < 32",
     "2026-11-29 08:53:46 WIB  SKIP short INJUSDT HH RSI 48.74 not > 68",
-    "2026-11-29 08:53:46 WIB  SKIP short FETUSDT HH RSI 47.14 not > 68"
+    "2026-11-29 08:53:46 WIB  SKIP short FETUSDT HH RSI 47.14 not > 68",
+    "2026-11-29 15:54:06 WIB  SKIP long NEARUSDT LL RSI 37.90 not < 32",
+    "2026-11-29 15:54:06 WIB  OPEN long INJUSDT LL @ 6.061000 RSI 19.21 < 32",
+    "2026-11-29 15:54:06 WIB  OPEN long FETUSDT LL @ 0.120500 RSI 28.82 < 32",
+    "2026-11-29 15:54:06 WIB  SKIP long ARBUSDT LL RSI 34.85 not < 32"
   ],
   "stats": {
     "trades": 16,
@@ -490,7 +522,7 @@
     "losses": 8,
     "flats": 0,
     "win_rate": 50.0,
-    "open": 1,
+    "open": 3,
     "gross_pnl": -13.5568666
   }
 }
