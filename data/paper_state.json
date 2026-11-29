@@ -28,11 +28,11 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-11-29T20:36:21Z",
-  "last_run_at_wib": "2026-11-30 03:36:21 WIB",
-  "cash": 192.2307042,
-  "equity": 192.72152436,
-  "realized_pnl": -7.7692958,
+  "last_run_at": "2026-11-29T21:29:32Z",
+  "last_run_at_wib": "2026-11-30 04:29:32 WIB",
+  "cash": 197.9131042,
+  "equity": 198.55906593,
+  "realized_pnl": -2.0868958,
   "positions": {
     "NEARUSDT": {
       "symbol": "NEARUSDT",
@@ -50,36 +50,8 @@
       "entry_rsi": 72.4411
     },
     "INJUSDT": null,
-    "RENDERUSDT": {
-      "symbol": "RENDERUSDT",
-      "side": "short",
-      "entry": 1.325,
-      "qty": 150.9433962264151,
-      "notional": 200.0,
-      "entry_fee": 0.08,
-      "entry_time": 1795958100,
-      "entry_close_time": 1795958999999,
-      "entry_reason": "HH",
-      "tp": 1.3051249999999999,
-      "pivot_time": 1795958100,
-      "pivot_price": 1.332,
-      "entry_rsi": 71.331
-    },
-    "FETUSDT": {
-      "symbol": "FETUSDT",
-      "side": "short",
-      "entry": 0.1239,
-      "qty": 1614.2050040355125,
-      "notional": 200.0,
-      "entry_fee": 0.08,
-      "entry_time": 1795967100,
-      "entry_close_time": 1795967999999,
-      "entry_reason": "HH",
-      "tp": 0.1220415,
-      "pivot_time": 1795965300,
-      "pivot_price": 0.1253,
-      "entry_rsi": 69.1025
-    },
+    "RENDERUSDT": null,
+    "FETUSDT": null,
     "ARBUSDT": null
   },
   "trades": [
@@ -481,21 +453,59 @@
       "pnl_pct": 1.5,
       "fees": 0.1588,
       "tp": 0.11097995000000001
+    },
+    {
+      "id": 22,
+      "symbol": "RENDERUSDT",
+      "side": "short",
+      "entry": 1.325,
+      "exit": 1.3051249999999999,
+      "qty": 150.9433962264151,
+      "notional": 200.0,
+      "entry_time": 1795958100,
+      "exit_time": 1795986000,
+      "entry_close_time": 1795958999999,
+      "exit_close_time": 1795986899999,
+      "entry_reason": "HH",
+      "exit_reason": "TP",
+      "pnl": 2.8412,
+      "pnl_pct": 1.5,
+      "fees": 0.1588,
+      "tp": 1.3051249999999999
+    },
+    {
+      "id": 23,
+      "symbol": "FETUSDT",
+      "side": "short",
+      "entry": 0.1239,
+      "exit": 0.1220415,
+      "qty": 1614.2050040355125,
+      "notional": 200.0,
+      "entry_time": 1795967100,
+      "exit_time": 1795986000,
+      "entry_close_time": 1795967999999,
+      "exit_close_time": 1795986899999,
+      "entry_reason": "HH",
+      "exit_reason": "TP",
+      "pnl": 2.8412,
+      "pnl_pct": 1.5,
+      "fees": 0.1588,
+      "tp": 0.1220415
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1795983300,
-    "INJUSDT": 1795983300,
-    "RENDERUSDT": 1795983300,
-    "FETUSDT": 1795983300,
-    "ARBUSDT": 1795983300
+    "NEARUSDT": 1795986000,
+    "INJUSDT": 1795986000,
+    "RENDERUSDT": 1795986000,
+    "FETUSDT": 1795986000,
+    "ARBUSDT": 1795986000
   },
   "last_prices": {
-    "NEARUSDT": 2.983,
-    "INJUSDT": 6.156,
-    "RENDERUSDT": 1.32,
-    "FETUSDT": 0.1236,
-    "ARBUSDT": 0.11088
+    "NEARUSDT": 2.967,
+    "INJUSDT": 6.09,
+    "RENDERUSDT": 1.307,
+    "FETUSDT": 0.1229,
+    "ARBUSDT": 0.10994
   },
   "errors": {},
   "events": [
@@ -623,15 +633,17 @@
     "2026-11-29 23:17:40 WIB  CLOSE short INJUSDT TP @ 6.157235 pnl=2.84",
     "2026-11-29 23:17:40 WIB  OPEN short FETUSDT HH @ 0.123900 RSI 69.10 > 68",
     "2026-11-30 01:53:39 WIB  SKIP long INJUSDT LL RSI 56.20 not < 32",
-    "2026-11-30 03:36:21 WIB  CLOSE short ARBUSDT TP @ 0.110980 pnl=2.84"
+    "2026-11-30 03:36:21 WIB  CLOSE short ARBUSDT TP @ 0.110980 pnl=2.84",
+    "2026-11-30 04:29:32 WIB  CLOSE short RENDERUSDT TP @ 1.305125 pnl=2.84",
+    "2026-11-30 04:29:32 WIB  CLOSE short FETUSDT TP @ 0.122041 pnl=2.84"
   ],
   "stats": {
-    "trades": 21,
-    "wins": 12,
+    "trades": 23,
+    "wins": 14,
     "losses": 9,
     "flats": 0,
-    "win_rate": 57.14,
-    "open": 3,
-    "gross_pnl": -7.7692958
+    "win_rate": 60.87,
+    "open": 1,
+    "gross_pnl": -2.0868958
   }
 }
