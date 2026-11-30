@@ -28,16 +28,30 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-11-30T13:07:26Z",
-  "last_run_at_wib": "2026-11-30 20:07:26 WIB",
+  "last_run_at": "2026-11-30T14:35:27Z",
+  "last_run_at_wib": "2026-11-30 21:35:27 WIB",
   "cash": 203.5931042,
-  "equity": 203.5931042,
+  "equity": 203.09794913,
   "realized_pnl": 3.5931042,
   "positions": {
     "NEARUSDT": null,
     "INJUSDT": null,
     "RENDERUSDT": null,
-    "FETUSDT": null,
+    "FETUSDT": {
+      "symbol": "FETUSDT",
+      "side": "long",
+      "entry": 0.1193,
+      "qty": 1676.4459346186086,
+      "notional": 200.0,
+      "entry_fee": 0.08,
+      "entry_time": 1796046300,
+      "entry_close_time": 1796047199999,
+      "entry_reason": "LL",
+      "tp": 0.12108949999999999,
+      "pivot_time": 1796046300,
+      "pivot_price": 0.1191,
+      "entry_rsi": 22.7876
+    },
     "ARBUSDT": null
   },
   "trades": [
@@ -518,18 +532,18 @@
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1796042700,
-    "INJUSDT": 1796042700,
-    "RENDERUSDT": 1796042700,
-    "FETUSDT": 1796042700,
-    "ARBUSDT": 1796042700
+    "NEARUSDT": 1796048100,
+    "INJUSDT": 1796048100,
+    "RENDERUSDT": 1796048100,
+    "FETUSDT": 1796048100,
+    "ARBUSDT": 1796048100
   },
   "last_prices": {
-    "NEARUSDT": 2.993,
-    "INJUSDT": 5.84,
-    "RENDERUSDT": 1.276,
-    "FETUSDT": 0.1226,
-    "ARBUSDT": 0.10794
+    "NEARUSDT": 2.945,
+    "INJUSDT": 5.768,
+    "RENDERUSDT": 1.263,
+    "FETUSDT": 0.1191,
+    "ARBUSDT": 0.107
   },
   "errors": {},
   "events": [
@@ -677,7 +691,8 @@
     "2026-11-30 18:55:09 WIB  SKIP short NEARUSDT HH RSI 46.33 not > 68",
     "2026-11-30 18:55:09 WIB  SKIP long INJUSDT LL RSI 43.16 not < 32",
     "2026-11-30 20:07:26 WIB  SKIP long NEARUSDT LL RSI 53.38 not < 32",
-    "2026-11-30 20:07:26 WIB  SKIP long FETUSDT LL RSI 44.45 not < 32"
+    "2026-11-30 20:07:26 WIB  SKIP long FETUSDT LL RSI 44.45 not < 32",
+    "2026-11-30 21:35:27 WIB  OPEN long FETUSDT LL @ 0.119300 RSI 22.79 < 32"
   ],
   "stats": {
     "trades": 25,
@@ -685,7 +700,7 @@
     "losses": 9,
     "flats": 0,
     "win_rate": 64.0,
-    "open": 0,
+    "open": 1,
     "gross_pnl": 3.5931042
   }
 }
