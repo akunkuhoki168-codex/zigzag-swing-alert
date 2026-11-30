@@ -28,13 +28,27 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-11-30T22:52:13Z",
-  "last_run_at_wib": "2026-12-01 05:52:13 WIB",
+  "last_run_at": "2026-11-30T23:52:39Z",
+  "last_run_at_wib": "2026-12-01 06:52:39 WIB",
   "cash": 204.09339624,
-  "equity": 203.18882452,
+  "equity": 188.88177021,
   "realized_pnl": 4.09339624,
   "positions": {
-    "NEARUSDT": null,
+    "NEARUSDT": {
+      "symbol": "NEARUSDT",
+      "side": "short",
+      "entry": 3.112,
+      "qty": 64.26735218508998,
+      "notional": 200.0,
+      "entry_fee": 0.08,
+      "entry_time": 1796079600,
+      "entry_close_time": 1796080499999,
+      "entry_reason": "HH",
+      "tp": 3.0653200000000003,
+      "pivot_time": 1796079600,
+      "pivot_price": 3.114,
+      "entry_rsi": 76.5505
+    },
     "INJUSDT": {
       "symbol": "INJUSDT",
       "side": "short",
@@ -598,18 +612,18 @@
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1796077800,
-    "INJUSDT": 1796077800,
-    "RENDERUSDT": 1796077800,
-    "FETUSDT": 1796077800,
-    "ARBUSDT": 1796077800
+    "NEARUSDT": 1796081400,
+    "INJUSDT": 1796081400,
+    "RENDERUSDT": 1796081400,
+    "FETUSDT": 1796081400,
+    "ARBUSDT": 1796081400
   },
   "last_prices": {
-    "NEARUSDT": 3.045,
-    "INJUSDT": 6.04,
-    "RENDERUSDT": 1.294,
-    "FETUSDT": 0.1225,
-    "ARBUSDT": 0.11281
+    "NEARUSDT": 3.134,
+    "INJUSDT": 6.164,
+    "RENDERUSDT": 1.312,
+    "FETUSDT": 0.1246,
+    "ARBUSDT": 0.11573
   },
   "errors": {},
   "events": [
@@ -775,7 +789,8 @@
     "2026-12-01 02:56:38 WIB  SKIP short FETUSDT HH RSI 39.21 not > 68",
     "2026-12-01 05:52:13 WIB  OPEN short INJUSDT HH @ 6.029000 RSI 74.32 > 68",
     "2026-12-01 05:52:13 WIB  OPEN short FETUSDT HH @ 0.123000 RSI 69.66 > 68",
-    "2026-12-01 05:52:13 WIB  OPEN short ARBUSDT HH @ 0.112320 RSI 74.31 > 68"
+    "2026-12-01 05:52:13 WIB  OPEN short ARBUSDT HH @ 0.112320 RSI 74.31 > 68",
+    "2026-12-01 06:52:39 WIB  OPEN short NEARUSDT HH @ 3.112000 RSI 76.55 > 68"
   ],
   "stats": {
     "trades": 27,
@@ -783,7 +798,7 @@
     "losses": 10,
     "flats": 0,
     "win_rate": 62.96,
-    "open": 3,
+    "open": 4,
     "gross_pnl": 4.09339624
   }
 }
