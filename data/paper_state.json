@@ -28,10 +28,10 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-12-02T02:52:36Z",
-  "last_run_at_wib": "2026-12-02 09:52:36 WIB",
+  "last_run_at": "2026-12-02T04:57:51Z",
+  "last_run_at_wib": "2026-12-02 11:57:51 WIB",
   "cash": 188.38653628,
-  "equity": 188.22856388,
+  "equity": 191.81230973,
   "realized_pnl": -11.61346372,
   "positions": {
     "NEARUSDT": null,
@@ -712,23 +712,21 @@
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1796178600,
-    "INJUSDT": 1796178600,
-    "RENDERUSDT": 1796178600,
-    "FETUSDT": 1796178600,
-    "ARBUSDT": 1796178600
+    "NEARUSDT": 1796185800,
+    "INJUSDT": 1796185800,
+    "RENDERUSDT": 1796185800,
+    "FETUSDT": 1796185800,
+    "ARBUSDT": 1796185800
   },
   "last_prices": {
-    "NEARUSDT": 3.133,
-    "INJUSDT": 6.021,
-    "RENDERUSDT": 1.281,
-    "FETUSDT": 0.1202,
-    "ARBUSDT": 0.11575
+    "NEARUSDT": 3.141,
+    "INJUSDT": 6.03,
+    "RENDERUSDT": 1.285,
+    "FETUSDT": 0.121,
+    "ARBUSDT": 0.11688
   },
   "errors": {},
   "events": [
-    "2026-11-25 20:34:35 WIB  SKIP long RENDERUSDT LL RSI 50.06 not < 32",
-    "2026-11-25 21:46:13 WIB  SKIP long NEARUSDT LL RSI 32.55 not < 32",
     "2026-11-25 21:46:13 WIB  SKIP long FETUSDT LL RSI 34.22 not < 32",
     "2026-11-25 21:46:13 WIB  OPEN long FETUSDT LL @ 0.100600 RSI 24.65 < 32",
     "2026-11-25 21:46:13 WIB  SKIP long ARBUSDT LL RSI 34.38 not < 32",
@@ -926,7 +924,9 @@
     "2026-12-02 05:45:04 WIB  OPEN long ARBUSDT LL @ 0.115660 RSI 31.98 < 32",
     "2026-12-02 07:23:37 WIB  OPEN long NEARUSDT LL @ 3.169000 RSI 25.90 < 32",
     "2026-12-02 07:23:37 WIB  CLOSE long NEARUSDT TP @ 3.216535 pnl=2.84",
-    "2026-12-02 07:23:37 WIB  OPEN long INJUSDT LL @ 6.021000 RSI 24.60 < 32"
+    "2026-12-02 07:23:37 WIB  OPEN long INJUSDT LL @ 6.021000 RSI 24.60 < 32",
+    "2026-12-02 11:57:51 WIB  SKIP long NEARUSDT LL RSI 44.38 not < 32",
+    "2026-12-02 11:57:51 WIB  SKIP long RENDERUSDT LL RSI 47.78 not < 32"
   ],
   "stats": {
     "trades": 33,
