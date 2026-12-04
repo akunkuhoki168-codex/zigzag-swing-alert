@@ -28,8 +28,8 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-12-04T11:45:40Z",
-  "last_run_at_wib": "2026-12-04 18:45:40 WIB",
+  "last_run_at": "2026-12-04T12:55:12Z",
+  "last_run_at_wib": "2026-12-04 19:55:12 WIB",
   "cash": 200.36483799,
   "equity": 200.36483799,
   "realized_pnl": 0.36483799,
@@ -936,25 +936,21 @@
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1796383800,
-    "INJUSDT": 1796383800,
-    "RENDERUSDT": 1796383800,
-    "FETUSDT": 1796383800,
-    "ARBUSDT": 1796383800
+    "NEARUSDT": 1796387400,
+    "INJUSDT": 1796387400,
+    "RENDERUSDT": 1796387400,
+    "FETUSDT": 1796387400,
+    "ARBUSDT": 1796387400
   },
   "last_prices": {
-    "NEARUSDT": 3.265,
-    "INJUSDT": 6.114,
-    "RENDERUSDT": 1.192,
-    "FETUSDT": 0.1167,
-    "ARBUSDT": 0.11804
+    "NEARUSDT": 3.314,
+    "INJUSDT": 6.268,
+    "RENDERUSDT": 1.214,
+    "FETUSDT": 0.1184,
+    "ARBUSDT": 0.12217
   },
   "errors": {},
   "events": [
-    "2026-12-01 08:15:02 WIB  CLOSE short FETUSDT TP @ 0.121155 pnl=2.84",
-    "2026-12-01 10:24:05 WIB  CLOSE short INJUSDT LL @ 6.177000 pnl=-5.07",
-    "2026-12-01 10:24:05 WIB  SKIP long INJUSDT LL RSI 67.76 not < 32",
-    "2026-12-01 10:24:05 WIB  OPEN short INJUSDT HH @ 6.193000 RSI 68.72 > 68",
     "2026-12-01 10:24:05 WIB  SKIP long FETUSDT LL RSI 57.09 not < 32",
     "2026-12-01 12:40:28 WIB  SKIP short FETUSDT HH RSI 62.86 not > 68",
     "2026-12-01 12:40:28 WIB  SKIP short FETUSDT HH RSI 57.09 not > 68",
@@ -1150,7 +1146,11 @@
     "2026-12-04 17:43:21 WIB  SKIP short ARBUSDT HH RSI 45.93 not > 68",
     "2026-12-04 18:45:40 WIB  SKIP short RENDERUSDT HH RSI 46.77 not > 68",
     "2026-12-04 18:45:40 WIB  SKIP short FETUSDT HH RSI 51.69 not > 68",
-    "2026-12-04 18:45:40 WIB  SKIP short ARBUSDT HH RSI 56.60 not > 68"
+    "2026-12-04 18:45:40 WIB  SKIP short ARBUSDT HH RSI 56.60 not > 68",
+    "2026-12-04 19:55:12 WIB  SKIP long INJUSDT LL RSI 48.30 not < 32",
+    "2026-12-04 19:55:12 WIB  SKIP short INJUSDT HH RSI 59.79 not > 68",
+    "2026-12-04 19:55:12 WIB  SKIP long RENDERUSDT LL RSI 54.57 not < 32",
+    "2026-12-04 19:55:12 WIB  SKIP short ARBUSDT HH RSI 64.58 not > 68"
   ],
   "stats": {
     "trades": 47,
