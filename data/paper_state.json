@@ -28,8 +28,8 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-12-05T18:59:50Z",
-  "last_run_at_wib": "2026-12-06 01:59:50 WIB",
+  "last_run_at": "2026-12-05T19:57:17Z",
+  "last_run_at_wib": "2026-12-06 02:57:17 WIB",
   "cash": 167.25607663,
   "equity": 167.25607663,
   "realized_pnl": -32.74392337,
@@ -1335,24 +1335,21 @@
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1796495400,
-    "INJUSDT": 1796495400,
-    "RENDERUSDT": 1796495400,
-    "FETUSDT": 1796495400,
-    "ARBUSDT": 1796495400
+    "NEARUSDT": 1796499000,
+    "INJUSDT": 1796499000,
+    "RENDERUSDT": 1796499000,
+    "FETUSDT": 1796499000,
+    "ARBUSDT": 1796499000
   },
   "last_prices": {
-    "NEARUSDT": 2.726,
-    "INJUSDT": 4.721,
-    "RENDERUSDT": 0.993,
-    "FETUSDT": 0.0947,
-    "ARBUSDT": 0.09846
+    "NEARUSDT": 2.703,
+    "INJUSDT": 4.69,
+    "RENDERUSDT": 0.987,
+    "FETUSDT": 0.0935,
+    "ARBUSDT": 0.09763
   },
   "errors": {},
   "events": [
-    "2026-12-04 17:43:21 WIB  SKIP short INJUSDT HH RSI 57.18 not > 68",
-    "2026-12-04 17:43:21 WIB  SKIP long RENDERUSDT LL RSI 54.81 not < 32",
-    "2026-12-04 17:43:21 WIB  SKIP short ARBUSDT HH RSI 45.93 not > 68",
     "2026-12-04 18:45:40 WIB  SKIP short RENDERUSDT HH RSI 46.77 not > 68",
     "2026-12-04 18:45:40 WIB  SKIP short FETUSDT HH RSI 51.69 not > 68",
     "2026-12-04 18:45:40 WIB  SKIP short ARBUSDT HH RSI 56.60 not > 68",
@@ -1549,7 +1546,10 @@
     "2026-12-06 01:59:50 WIB  SKIP long INJUSDT LL RSI 49.80 not < 32",
     "2026-12-06 01:59:50 WIB  SKIP short RENDERUSDT HH RSI 51.24 not > 68",
     "2026-12-06 01:59:50 WIB  SKIP long FETUSDT LL RSI 50.16 not < 32",
-    "2026-12-06 01:59:50 WIB  SKIP long ARBUSDT LL RSI 52.08 not < 32"
+    "2026-12-06 01:59:50 WIB  SKIP long ARBUSDT LL RSI 52.08 not < 32",
+    "2026-12-06 02:57:17 WIB  SKIP long NEARUSDT LL RSI 49.52 not < 32",
+    "2026-12-06 02:57:17 WIB  SKIP long INJUSDT LL RSI 47.13 not < 32",
+    "2026-12-06 02:57:17 WIB  SKIP long RENDERUSDT LL RSI 42.96 not < 32"
   ],
   "stats": {
     "trades": 68,
