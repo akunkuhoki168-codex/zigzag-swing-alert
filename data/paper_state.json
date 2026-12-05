@@ -28,8 +28,8 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-12-05T16:24:08Z",
-  "last_run_at_wib": "2026-12-05 23:24:08 WIB",
+  "last_run_at": "2026-12-05T17:16:54Z",
+  "last_run_at_wib": "2026-12-06 00:16:54 WIB",
   "cash": 167.25607663,
   "equity": 167.25607663,
   "realized_pnl": -32.74392337,
@@ -1335,32 +1335,21 @@
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1796486400,
-    "INJUSDT": 1796486400,
-    "RENDERUSDT": 1796486400,
-    "FETUSDT": 1796486400,
-    "ARBUSDT": 1796486400
+    "NEARUSDT": 1796490000,
+    "INJUSDT": 1796490000,
+    "RENDERUSDT": 1796490000,
+    "FETUSDT": 1796490000,
+    "ARBUSDT": 1796490000
   },
   "last_prices": {
-    "NEARUSDT": 2.573,
-    "INJUSDT": 4.517,
-    "RENDERUSDT": 0.967,
-    "FETUSDT": 0.0913,
-    "ARBUSDT": 0.09366
+    "NEARUSDT": 2.654,
+    "INJUSDT": 4.742,
+    "RENDERUSDT": 0.99,
+    "FETUSDT": 0.0946,
+    "ARBUSDT": 0.09697
   },
   "errors": {},
   "events": [
-    "2026-12-04 08:33:47 WIB  SKIP long INJUSDT LL RSI 54.44 not < 32",
-    "2026-12-04 08:33:47 WIB  SKIP long FETUSDT LL RSI 53.25 not < 32",
-    "2026-12-04 10:22:52 WIB  SKIP long NEARUSDT LL RSI 53.15 not < 32",
-    "2026-12-04 10:22:52 WIB  SKIP long NEARUSDT LL RSI 42.51 not < 32",
-    "2026-12-04 10:22:52 WIB  SKIP long NEARUSDT LL RSI 39.78 not < 32",
-    "2026-12-04 10:22:52 WIB  SKIP long INJUSDT LL RSI 51.69 not < 32",
-    "2026-12-04 10:22:52 WIB  SKIP long FETUSDT LL RSI 53.88 not < 32",
-    "2026-12-04 11:45:31 WIB  SKIP long ARBUSDT LL RSI 50.17 not < 32",
-    "2026-12-04 13:50:31 WIB  OPEN long NEARUSDT LL @ 3.250000 RSI 27.93 < 32",
-    "2026-12-04 13:50:31 WIB  CLOSE long NEARUSDT TP @ 3.298750 pnl=2.84",
-    "2026-12-04 13:50:31 WIB  SKIP long INJUSDT LL RSI 45.93 not < 32",
     "2026-12-04 13:50:31 WIB  SKIP long RENDERUSDT LL RSI 55.35 not < 32",
     "2026-12-04 13:50:31 WIB  SKIP long FETUSDT LL RSI 43.11 not < 32",
     "2026-12-04 13:50:31 WIB  SKIP long ARBUSDT LL RSI 41.34 not < 32",
@@ -1549,7 +1538,18 @@
     "2026-12-05 23:24:08 WIB  SKIP long INJUSDT LL RSI 35.90 not < 32",
     "2026-12-05 23:24:08 WIB  SKIP long FETUSDT LL RSI 39.88 not < 32",
     "2026-12-05 23:24:08 WIB  SKIP long ARBUSDT LL RSI 44.95 not < 32",
-    "2026-12-05 23:24:08 WIB  SKIP long ARBUSDT LL RSI 40.37 not < 32"
+    "2026-12-05 23:24:08 WIB  SKIP long ARBUSDT LL RSI 40.37 not < 32",
+    "2026-12-06 00:16:54 WIB  SKIP long NEARUSDT LL RSI 40.20 not < 32",
+    "2026-12-06 00:16:54 WIB  SKIP short NEARUSDT HH RSI 51.75 not > 68",
+    "2026-12-06 00:16:54 WIB  SKIP long INJUSDT LL RSI 35.15 not < 32",
+    "2026-12-06 00:16:54 WIB  SKIP short INJUSDT HH RSI 40.53 not > 68",
+    "2026-12-06 00:16:54 WIB  SKIP long INJUSDT LL RSI 52.36 not < 32",
+    "2026-12-06 00:16:54 WIB  SKIP short INJUSDT HH RSI 55.77 not > 68",
+    "2026-12-06 00:16:54 WIB  SKIP long RENDERUSDT LL RSI 38.42 not < 32",
+    "2026-12-06 00:16:54 WIB  SKIP long FETUSDT LL RSI 46.68 not < 32",
+    "2026-12-06 00:16:54 WIB  SKIP short FETUSDT HH RSI 54.09 not > 68",
+    "2026-12-06 00:16:54 WIB  SKIP long ARBUSDT LL RSI 45.34 not < 32",
+    "2026-12-06 00:16:54 WIB  SKIP short ARBUSDT HH RSI 54.75 not > 68"
   ],
   "stats": {
     "trades": 68,
