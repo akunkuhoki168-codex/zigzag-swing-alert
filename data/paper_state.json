@@ -23,13 +23,13 @@
     "rsi_long_max": 32.0,
     "rsi_short_min": 68.0
   },
-  "data_source": "fapi.binance.com",
+  "data_source": "www.binance.com",
   "data_market": "usd-m",
-  "data_note": "USD-M klines from fapi.binance.com.",
+  "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-12-06T04:37:49Z",
-  "last_run_at_wib": "2026-12-06 11:37:49 WIB",
+  "last_run_at": "2026-12-06T05:39:03Z",
+  "last_run_at_wib": "2026-12-06 12:39:03 WIB",
   "cash": 167.25607663,
   "equity": 167.25607663,
   "realized_pnl": -32.74392337,
@@ -1335,18 +1335,18 @@
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1796530500,
-    "INJUSDT": 1796530500,
-    "RENDERUSDT": 1796530500,
-    "FETUSDT": 1796530500,
-    "ARBUSDT": 1796530500
+    "NEARUSDT": 1796534100,
+    "INJUSDT": 1796534100,
+    "RENDERUSDT": 1796534100,
+    "FETUSDT": 1796534100,
+    "ARBUSDT": 1796534100
   },
   "last_prices": {
-    "NEARUSDT": 2.822,
-    "INJUSDT": 4.813,
-    "RENDERUSDT": 1.008,
-    "FETUSDT": 0.0943,
-    "ARBUSDT": 0.10053
+    "NEARUSDT": 2.847,
+    "INJUSDT": 4.81,
+    "RENDERUSDT": 1.002,
+    "FETUSDT": 0.094,
+    "ARBUSDT": 0.09978
   },
   "errors": {},
   "events": [
