@@ -28,10 +28,10 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-12-06T16:17:36Z",
-  "last_run_at_wib": "2026-12-06 23:17:36 WIB",
+  "last_run_at": "2026-12-06T17:12:00Z",
+  "last_run_at_wib": "2026-12-07 00:12:00 WIB",
   "cash": 144.58111233,
-  "equity": 132.15050001,
+  "equity": 135.72677784,
   "realized_pnl": -55.41888767,
   "positions": {
     "NEARUSDT": null,
@@ -1458,23 +1458,21 @@
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1796572800,
-    "INJUSDT": 1796572800,
-    "RENDERUSDT": 1796572800,
-    "FETUSDT": 1796572800,
-    "ARBUSDT": 1796572800
+    "NEARUSDT": 1796575500,
+    "INJUSDT": 1796575500,
+    "RENDERUSDT": 1796575500,
+    "FETUSDT": 1796575500,
+    "ARBUSDT": 1796575500
   },
   "last_prices": {
-    "NEARUSDT": 3.011,
-    "INJUSDT": 5.578,
-    "RENDERUSDT": 1.084,
-    "FETUSDT": 0.0978,
-    "ARBUSDT": 0.11518
+    "NEARUSDT": 2.995,
+    "INJUSDT": 5.49,
+    "RENDERUSDT": 1.082,
+    "FETUSDT": 0.0983,
+    "ARBUSDT": 0.11258
   },
   "errors": {},
   "events": [
-    "2026-12-05 06:34:34 WIB  SKIP long ARBUSDT LL RSI 35.73 not < 32",
-    "2026-12-05 06:34:34 WIB  OPEN long ARBUSDT LL @ 0.102790 RSI 16.82 < 32",
     "2026-12-05 06:34:34 WIB  CLOSE long ARBUSDT TP @ 0.104332 pnl=2.84",
     "2026-12-05 07:37:50 WIB  OPEN long NEARUSDT LL @ 2.882000 RSI 29.25 < 32",
     "2026-12-05 07:37:50 WIB  CLOSE long RENDERUSDT HH @ 1.028000 pnl=-14.43",
@@ -1672,7 +1670,9 @@
     "2026-12-06 23:17:36 WIB  OPEN short INJUSDT HH @ 5.522000 RSI 72.27 > 68",
     "2026-12-06 23:17:36 WIB  SKIP long FETUSDT LL RSI 55.55 not < 32",
     "2026-12-06 23:17:36 WIB  SKIP long FETUSDT LL RSI 56.09 not < 32",
-    "2026-12-06 23:17:36 WIB  SKIP long ARBUSDT LL RSI 61.54 not < 32"
+    "2026-12-06 23:17:36 WIB  SKIP long ARBUSDT LL RSI 61.54 not < 32",
+    "2026-12-07 00:12:00 WIB  SKIP short NEARUSDT HH RSI 62.59 not > 68",
+    "2026-12-07 00:12:00 WIB  SKIP short FETUSDT HH RSI 57.20 not > 68"
   ],
   "stats": {
     "trades": 73,
