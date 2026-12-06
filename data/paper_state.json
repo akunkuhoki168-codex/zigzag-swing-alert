@@ -28,10 +28,10 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-12-06T08:51:23Z",
-  "last_run_at_wib": "2026-12-06 15:51:23 WIB",
+  "last_run_at": "2026-12-06T09:44:23Z",
+  "last_run_at_wib": "2026-12-06 16:44:23 WIB",
   "cash": 167.25607663,
-  "equity": 166.50271957,
+  "equity": 163.81283424,
   "realized_pnl": -32.74392337,
   "positions": {
     "NEARUSDT": null,
@@ -1349,23 +1349,21 @@
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1796545800,
-    "INJUSDT": 1796545800,
-    "RENDERUSDT": 1796545800,
-    "FETUSDT": 1796545800,
-    "ARBUSDT": 1796545800
+    "NEARUSDT": 1796548500,
+    "INJUSDT": 1796548500,
+    "RENDERUSDT": 1796548500,
+    "FETUSDT": 1796548500,
+    "ARBUSDT": 1796548500
   },
   "last_prices": {
-    "NEARUSDT": 2.868,
-    "INJUSDT": 5.073,
-    "RENDERUSDT": 1.018,
-    "FETUSDT": 0.0952,
-    "ARBUSDT": 0.10201
+    "NEARUSDT": 2.834,
+    "INJUSDT": 5.141,
+    "RENDERUSDT": 1.011,
+    "FETUSDT": 0.0945,
+    "ARBUSDT": 0.10413
   },
   "errors": {},
   "events": [
-    "2026-12-05 02:48:14 WIB  SKIP short FETUSDT HH RSI 34.38 not > 68",
-    "2026-12-05 02:48:14 WIB  SKIP short ARBUSDT HH RSI 53.32 not > 68",
     "2026-12-05 02:48:14 WIB  SKIP long ARBUSDT LL RSI 63.75 not < 32",
     "2026-12-05 02:48:14 WIB  SKIP short ARBUSDT HH RSI 55.80 not > 68",
     "2026-12-05 03:37:42 WIB  SKIP short NEARUSDT HH RSI 46.70 not > 68",
@@ -1563,7 +1561,9 @@
     "2026-12-06 14:57:33 WIB  SKIP long FETUSDT LL RSI 50.48 not < 32",
     "2026-12-06 14:57:33 WIB  SKIP long ARBUSDT LL RSI 48.87 not < 32",
     "2026-12-06 15:51:23 WIB  OPEN short INJUSDT HH @ 5.058000 RSI 75.12 > 68",
-    "2026-12-06 15:51:23 WIB  SKIP short ARBUSDT HH RSI 51.38 not > 68"
+    "2026-12-06 15:51:23 WIB  SKIP short ARBUSDT HH RSI 51.38 not > 68",
+    "2026-12-06 16:44:23 WIB  SKIP short NEARUSDT HH RSI 52.13 not > 68",
+    "2026-12-06 16:44:23 WIB  SKIP short ARBUSDT HH RSI 62.05 not > 68"
   ],
   "stats": {
     "trades": 68,
