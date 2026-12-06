@@ -28,10 +28,10 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-12-06T14:30:44Z",
-  "last_run_at_wib": "2026-12-06 21:30:44 WIB",
+  "last_run_at": "2026-12-06T15:23:08Z",
+  "last_run_at_wib": "2026-12-06 22:23:08 WIB",
   "cash": 144.58111233,
-  "equity": 140.54359295,
+  "equity": 137.63545342,
   "realized_pnl": -55.41888767,
   "positions": {
     "NEARUSDT": null,
@@ -1444,23 +1444,21 @@
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1796566500,
-    "INJUSDT": 1796566500,
-    "RENDERUSDT": 1796566500,
-    "FETUSDT": 1796566500,
-    "ARBUSDT": 1796566500
+    "NEARUSDT": 1796569200,
+    "INJUSDT": 1796569200,
+    "RENDERUSDT": 1796569200,
+    "FETUSDT": 1796569200,
+    "ARBUSDT": 1796569200
   },
   "last_prices": {
-    "NEARUSDT": 2.955,
-    "INJUSDT": 5.381,
-    "RENDERUSDT": 1.052,
-    "FETUSDT": 0.0973,
-    "ARBUSDT": 0.11606
+    "NEARUSDT": 2.974,
+    "INJUSDT": 5.414,
+    "RENDERUSDT": 1.067,
+    "FETUSDT": 0.097,
+    "ARBUSDT": 0.115
   },
   "errors": {},
   "events": [
-    "2026-12-05 05:33:58 WIB  OPEN long INJUSDT LL @ 5.590000 RSI 24.48 < 32",
-    "2026-12-05 05:33:58 WIB  OPEN long FETUSDT LL @ 0.106700 RSI 29.54 < 32",
     "2026-12-05 05:33:58 WIB  SKIP long ARBUSDT LL RSI 42.48 not < 32",
     "2026-12-05 06:34:34 WIB  SKIP long NEARUSDT LL RSI 43.30 not < 32",
     "2026-12-05 06:34:34 WIB  OPEN long NEARUSDT LL @ 2.869000 RSI 21.56 < 32",
@@ -1658,7 +1656,9 @@
     "2026-12-06 21:30:44 WIB  CLOSE short INJUSDT TP @ 5.352490 pnl=2.84",
     "2026-12-06 21:30:44 WIB  SKIP long INJUSDT LL RSI 68.97 not < 32",
     "2026-12-06 21:30:44 WIB  CLOSE short ARBUSDT LL @ 0.116220 pnl=-20.59",
-    "2026-12-06 21:30:44 WIB  SKIP long ARBUSDT LL RSI 70.03 not < 32"
+    "2026-12-06 21:30:44 WIB  SKIP long ARBUSDT LL RSI 70.03 not < 32",
+    "2026-12-06 22:23:08 WIB  SKIP short NEARUSDT HH RSI 58.33 not > 68",
+    "2026-12-06 22:23:08 WIB  SKIP long FETUSDT LL RSI 56.05 not < 32"
   ],
   "stats": {
     "trades": 73,
