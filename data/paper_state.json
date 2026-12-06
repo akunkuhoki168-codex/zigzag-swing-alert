@@ -28,8 +28,8 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-12-06T00:02:44Z",
-  "last_run_at_wib": "2026-12-06 07:02:44 WIB",
+  "last_run_at": "2026-12-06T01:13:33Z",
+  "last_run_at_wib": "2026-12-06 08:13:33 WIB",
   "cash": 167.25607663,
   "equity": 167.25607663,
   "realized_pnl": -32.74392337,
@@ -1335,24 +1335,21 @@
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1796514300,
-    "INJUSDT": 1796514300,
-    "RENDERUSDT": 1796514300,
-    "FETUSDT": 1796514300,
-    "ARBUSDT": 1796514300
+    "NEARUSDT": 1796517900,
+    "INJUSDT": 1796517900,
+    "RENDERUSDT": 1796517900,
+    "FETUSDT": 1796517900,
+    "ARBUSDT": 1796517900
   },
   "last_prices": {
-    "NEARUSDT": 2.818,
-    "INJUSDT": 4.876,
-    "RENDERUSDT": 1.015,
-    "FETUSDT": 0.0951,
-    "ARBUSDT": 0.10136
+    "NEARUSDT": 2.814,
+    "INJUSDT": 4.809,
+    "RENDERUSDT": 1.01,
+    "FETUSDT": 0.094,
+    "ARBUSDT": 0.10236
   },
   "errors": {},
   "events": [
-    "2026-12-04 22:28:11 WIB  SKIP long ARBUSDT LL RSI 49.53 not < 32",
-    "2026-12-04 22:28:11 WIB  SKIP long ARBUSDT LL RSI 53.85 not < 32",
-    "2026-12-04 23:33:22 WIB  SKIP long NEARUSDT LL RSI 36.12 not < 32",
     "2026-12-04 23:33:22 WIB  SKIP long INJUSDT LL RSI 46.66 not < 32",
     "2026-12-04 23:33:22 WIB  SKIP long RENDERUSDT LL RSI 32.56 not < 32",
     "2026-12-04 23:33:22 WIB  SKIP short ARBUSDT HH RSI 50.62 not > 68",
@@ -1549,7 +1546,10 @@
     "2026-12-06 06:15:47 WIB  SKIP short FETUSDT HH RSI 53.44 not > 68",
     "2026-12-06 06:15:47 WIB  SKIP short ARBUSDT HH RSI 62.49 not > 68",
     "2026-12-06 07:02:44 WIB  SKIP long NEARUSDT LL RSI 57.13 not < 32",
-    "2026-12-06 07:02:44 WIB  SKIP long FETUSDT LL RSI 48.74 not < 32"
+    "2026-12-06 07:02:44 WIB  SKIP long FETUSDT LL RSI 48.74 not < 32",
+    "2026-12-06 08:13:33 WIB  SKIP short INJUSDT HH RSI 47.32 not > 68",
+    "2026-12-06 08:13:33 WIB  SKIP short ARBUSDT HH RSI 65.02 not > 68",
+    "2026-12-06 08:13:33 WIB  SKIP short ARBUSDT HH RSI 58.53 not > 68"
   ],
   "stats": {
     "trades": 68,
