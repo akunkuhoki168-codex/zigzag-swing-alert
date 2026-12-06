@@ -28,10 +28,10 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-12-06T19:46:20Z",
-  "last_run_at_wib": "2026-12-07 02:46:20 WIB",
+  "last_run_at": "2026-12-06T20:35:32Z",
+  "last_run_at_wib": "2026-12-07 03:35:32 WIB",
   "cash": 147.42231233,
-  "equity": 140.28277745,
+  "equity": 139.11952163,
   "realized_pnl": -52.57768767,
   "positions": {
     "NEARUSDT": null,
@@ -1463,23 +1463,21 @@
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1796585400,
-    "INJUSDT": 1796585400,
-    "RENDERUSDT": 1796585400,
-    "FETUSDT": 1796585400,
-    "ARBUSDT": 1796585400
+    "NEARUSDT": 1796588100,
+    "INJUSDT": 1796588100,
+    "RENDERUSDT": 1796588100,
+    "FETUSDT": 1796588100,
+    "ARBUSDT": 1796588100
   },
   "last_prices": {
-    "NEARUSDT": 2.986,
-    "INJUSDT": 5.389,
-    "RENDERUSDT": 1.068,
-    "FETUSDT": 0.0958,
-    "ARBUSDT": 0.11119
+    "NEARUSDT": 2.963,
+    "INJUSDT": 5.377,
+    "RENDERUSDT": 1.074,
+    "FETUSDT": 0.0963,
+    "ARBUSDT": 0.11118
   },
   "errors": {},
   "events": [
-    "2026-12-05 07:37:50 WIB  SKIP short RENDERUSDT HH RSI 29.79 not > 68",
-    "2026-12-05 07:37:50 WIB  OPEN long ARBUSDT LL @ 0.101120 RSI 20.74 < 32",
     "2026-12-05 07:37:50 WIB  CLOSE long ARBUSDT TP @ 0.102637 pnl=2.84",
     "2026-12-05 09:13:13 WIB  OPEN long RENDERUSDT LL @ 1.008000 RSI 26.70 < 32",
     "2026-12-05 09:13:13 WIB  CLOSE long FETUSDT HH @ 0.092200 pnl=-27.33",
@@ -1677,7 +1675,9 @@
     "2026-12-07 00:12:00 WIB  SKIP short FETUSDT HH RSI 57.20 not > 68",
     "2026-12-07 01:00:03 WIB  CLOSE short INJUSDT TP @ 5.439170 pnl=2.84",
     "2026-12-07 01:52:41 WIB  SKIP long NEARUSDT LL RSI 51.77 not < 32",
-    "2026-12-07 01:52:41 WIB  SKIP long FETUSDT LL RSI 41.92 not < 32"
+    "2026-12-07 01:52:41 WIB  SKIP long FETUSDT LL RSI 41.92 not < 32",
+    "2026-12-07 03:35:32 WIB  SKIP long INJUSDT LL RSI 52.51 not < 32",
+    "2026-12-07 03:35:32 WIB  SKIP long ARBUSDT LL RSI 49.52 not < 32"
   ],
   "stats": {
     "trades": 74,
