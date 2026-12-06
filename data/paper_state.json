@@ -28,10 +28,10 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-12-06T18:00:03Z",
-  "last_run_at_wib": "2026-12-07 01:00:03 WIB",
+  "last_run_at": "2026-12-06T18:52:41Z",
+  "last_run_at_wib": "2026-12-07 01:52:41 WIB",
   "cash": 147.42231233,
-  "equity": 140.28277745,
+  "equity": 140.86440535,
   "realized_pnl": -52.57768767,
   "positions": {
     "NEARUSDT": null,
@@ -1463,23 +1463,21 @@
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1796578200,
-    "INJUSDT": 1796578200,
-    "RENDERUSDT": 1796578200,
-    "FETUSDT": 1796579100,
-    "ARBUSDT": 1796579100
+    "NEARUSDT": 1796581800,
+    "INJUSDT": 1796581800,
+    "RENDERUSDT": 1796581800,
+    "FETUSDT": 1796581800,
+    "ARBUSDT": 1796581800
   },
   "last_prices": {
-    "NEARUSDT": 2.928,
-    "INJUSDT": 5.436,
-    "RENDERUSDT": 1.068,
-    "FETUSDT": 0.0964,
-    "ARBUSDT": 0.11145
+    "NEARUSDT": 2.971,
+    "INJUSDT": 5.367,
+    "RENDERUSDT": 1.065,
+    "FETUSDT": 0.0968,
+    "ARBUSDT": 0.11103
   },
   "errors": {},
   "events": [
-    "2026-12-05 07:37:50 WIB  OPEN long NEARUSDT LL @ 2.882000 RSI 29.25 < 32",
-    "2026-12-05 07:37:50 WIB  CLOSE long RENDERUSDT HH @ 1.028000 pnl=-14.43",
     "2026-12-05 07:37:50 WIB  SKIP short RENDERUSDT HH RSI 29.79 not > 68",
     "2026-12-05 07:37:50 WIB  OPEN long ARBUSDT LL @ 0.101120 RSI 20.74 < 32",
     "2026-12-05 07:37:50 WIB  CLOSE long ARBUSDT TP @ 0.102637 pnl=2.84",
@@ -1677,7 +1675,9 @@
     "2026-12-06 23:17:36 WIB  SKIP long ARBUSDT LL RSI 61.54 not < 32",
     "2026-12-07 00:12:00 WIB  SKIP short NEARUSDT HH RSI 62.59 not > 68",
     "2026-12-07 00:12:00 WIB  SKIP short FETUSDT HH RSI 57.20 not > 68",
-    "2026-12-07 01:00:03 WIB  CLOSE short INJUSDT TP @ 5.439170 pnl=2.84"
+    "2026-12-07 01:00:03 WIB  CLOSE short INJUSDT TP @ 5.439170 pnl=2.84",
+    "2026-12-07 01:52:41 WIB  SKIP long NEARUSDT LL RSI 51.77 not < 32",
+    "2026-12-07 01:52:41 WIB  SKIP long FETUSDT LL RSI 41.92 not < 32"
   ],
   "stats": {
     "trades": 74,
