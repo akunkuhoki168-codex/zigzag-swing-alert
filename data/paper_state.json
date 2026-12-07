@@ -28,17 +28,31 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-12-07T14:13:12Z",
-  "last_run_at_wib": "2026-12-07 21:13:12 WIB",
-  "cash": 141.05828132,
-  "equity": 141.05828132,
-  "realized_pnl": -58.94171868,
+  "last_run_at": "2026-12-07T15:29:10Z",
+  "last_run_at_wib": "2026-12-07 22:29:10 WIB",
+  "cash": 143.89708132,
+  "equity": 143.73708132,
+  "realized_pnl": -56.10291868,
   "positions": {
     "NEARUSDT": null,
     "INJUSDT": null,
     "RENDERUSDT": null,
     "FETUSDT": null,
-    "ARBUSDT": null
+    "ARBUSDT": {
+      "symbol": "ARBUSDT",
+      "side": "long",
+      "entry": 0.10429,
+      "qty": 1917.7294083804777,
+      "notional": 200.0,
+      "entry_fee": 0.08,
+      "entry_time": 1796655600,
+      "entry_close_time": 1796656499999,
+      "entry_reason": "LL",
+      "tp": 0.10585434999999999,
+      "pivot_time": 1796653800,
+      "pivot_price": 0.1036,
+      "entry_rsi": 31.6756
+    }
   },
   "trades": [
     {
@@ -1465,30 +1479,43 @@
       "pnl_pct": -3.100775,
       "fees": 0.16248062,
       "tp": 1.01652
+    },
+    {
+      "id": 76,
+      "symbol": "NEARUSDT",
+      "side": "long",
+      "entry": 2.729,
+      "exit": 2.769935,
+      "qty": 73.28691828508612,
+      "notional": 200.0,
+      "entry_time": 1796653800,
+      "exit_time": 1796655600,
+      "entry_close_time": 1796654699999,
+      "exit_close_time": 1796656499999,
+      "entry_reason": "LL",
+      "exit_reason": "TP",
+      "pnl": 2.8388,
+      "pnl_pct": 1.5,
+      "fees": 0.1612,
+      "tp": 2.769935
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1796651100,
-    "INJUSDT": 1796651100,
-    "RENDERUSDT": 1796651100,
-    "FETUSDT": 1796651100,
-    "ARBUSDT": 1796651100
+    "NEARUSDT": 1796655600,
+    "INJUSDT": 1796655600,
+    "RENDERUSDT": 1796655600,
+    "FETUSDT": 1796655600,
+    "ARBUSDT": 1796655600
   },
   "last_prices": {
-    "NEARUSDT": 2.768,
-    "INJUSDT": 5.18,
-    "RENDERUSDT": 1.063,
-    "FETUSDT": 0.0918,
-    "ARBUSDT": 0.10491
+    "NEARUSDT": 2.754,
+    "INJUSDT": 5.243,
+    "RENDERUSDT": 1.074,
+    "FETUSDT": 0.0934,
+    "ARBUSDT": 0.10429
   },
   "errors": {},
   "events": [
-    "2026-12-05 11:32:26 WIB  SKIP short FETUSDT HH RSI 40.70 not > 68",
-    "2026-12-05 11:32:26 WIB  SKIP short ARBUSDT HH RSI 40.70 not > 68",
-    "2026-12-05 11:32:26 WIB  SKIP short ARBUSDT HH RSI 36.29 not > 68",
-    "2026-12-05 12:32:45 WIB  SKIP short NEARUSDT HH RSI 42.39 not > 68",
-    "2026-12-05 12:32:45 WIB  SKIP short NEARUSDT HH RSI 48.00 not > 68",
-    "2026-12-05 12:32:45 WIB  SKIP short INJUSDT HH RSI 38.83 not > 68",
     "2026-12-05 12:32:45 WIB  SKIP long INJUSDT LL RSI 42.10 not < 32",
     "2026-12-05 12:32:45 WIB  SKIP short INJUSDT HH RSI 47.49 not > 68",
     "2026-12-05 12:32:45 WIB  SKIP short FETUSDT HH RSI 47.50 not > 68",
@@ -1682,15 +1709,21 @@
     "2026-12-07 16:17:43 WIB  SKIP long ARBUSDT LL RSI 47.23 not < 32",
     "2026-12-07 17:43:10 WIB  SKIP short RENDERUSDT HH RSI 53.41 not > 68",
     "2026-12-07 18:43:48 WIB  SKIP short INJUSDT HH RSI 48.10 not > 68",
-    "2026-12-07 18:43:48 WIB  SKIP short FETUSDT HH RSI 48.54 not > 68"
+    "2026-12-07 18:43:48 WIB  SKIP short FETUSDT HH RSI 48.54 not > 68",
+    "2026-12-07 22:29:10 WIB  OPEN long NEARUSDT LL @ 2.729000 RSI 26.25 < 32",
+    "2026-12-07 22:29:10 WIB  CLOSE long NEARUSDT TP @ 2.769935 pnl=2.84",
+    "2026-12-07 22:29:10 WIB  SKIP long INJUSDT LL RSI 43.05 not < 32",
+    "2026-12-07 22:29:10 WIB  SKIP long RENDERUSDT LL RSI 42.29 not < 32",
+    "2026-12-07 22:29:10 WIB  SKIP long FETUSDT LL RSI 40.65 not < 32",
+    "2026-12-07 22:29:10 WIB  OPEN long ARBUSDT LL @ 0.104290 RSI 31.68 < 32"
   ],
   "stats": {
-    "trades": 75,
-    "wins": 51,
+    "trades": 76,
+    "wins": 52,
     "losses": 24,
     "flats": 0,
-    "win_rate": 68.0,
-    "open": 0,
-    "gross_pnl": -58.94171868
+    "win_rate": 68.42,
+    "open": 1,
+    "gross_pnl": -56.10291868
   }
 }
