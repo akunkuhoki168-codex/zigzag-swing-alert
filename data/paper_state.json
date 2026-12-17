@@ -28,11 +28,11 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-12-17T16:26:37Z",
-  "last_run_at_wib": "2026-12-17 23:26:37 WIB",
-  "cash": 170.15496653,
-  "equity": 156.63015004,
-  "realized_pnl": -29.84503347,
+  "last_run_at": "2026-12-17T20:43:42Z",
+  "last_run_at_wib": "2026-12-18 03:43:42 WIB",
+  "cash": 172.99616653,
+  "equity": 153.30527822,
+  "realized_pnl": -27.00383347,
   "positions": {
     "NEARUSDT": {
       "symbol": "NEARUSDT",
@@ -49,21 +49,7 @@
       "pivot_price": 2.286,
       "entry_rsi": 70.4599
     },
-    "INJUSDT": {
-      "symbol": "INJUSDT",
-      "side": "short",
-      "entry": 5.059,
-      "qty": 39.533504645186795,
-      "notional": 200.0,
-      "entry_fee": 0.08,
-      "entry_time": 1797518700,
-      "entry_close_time": 1797519599999,
-      "entry_reason": "HH",
-      "tp": 4.983115,
-      "pivot_time": 1797518700,
-      "pivot_price": 5.071,
-      "entry_rsi": 75.594
-    },
+    "INJUSDT": null,
     "RENDERUSDT": {
       "symbol": "RENDERUSDT",
       "side": "short",
@@ -79,7 +65,21 @@
       "pivot_price": 0.996,
       "entry_rsi": 69.9435
     },
-    "FETUSDT": null,
+    "FETUSDT": {
+      "symbol": "FETUSDT",
+      "side": "short",
+      "entry": 0.0916,
+      "qty": 2183.406113537118,
+      "notional": 200.0,
+      "entry_fee": 0.08,
+      "entry_time": 1797525000,
+      "entry_close_time": 1797525899999,
+      "entry_reason": "HH",
+      "tp": 0.090226,
+      "pivot_time": 1797525000,
+      "pivot_price": 0.0921,
+      "entry_rsi": 75.9748
+    },
     "ARBUSDT": null
   },
   "trades": [
@@ -2229,26 +2229,43 @@
       "pnl_pct": 1.5,
       "fees": 0.1588,
       "tp": 0.10572005
+    },
+    {
+      "id": 114,
+      "symbol": "INJUSDT",
+      "side": "short",
+      "entry": 5.059,
+      "exit": 4.983115,
+      "qty": 39.533504645186795,
+      "notional": 200.0,
+      "entry_time": 1797518700,
+      "exit_time": 1797537600,
+      "entry_close_time": 1797519599999,
+      "exit_close_time": 1797538499999,
+      "entry_reason": "HH",
+      "exit_reason": "TP",
+      "pnl": 2.8412,
+      "pnl_pct": 1.5,
+      "fees": 0.1588,
+      "tp": 4.983115
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1797523200,
-    "INJUSDT": 1797523200,
-    "RENDERUSDT": 1797523200,
-    "FETUSDT": 1797523200,
-    "ARBUSDT": 1797523200
+    "NEARUSDT": 1797538500,
+    "INJUSDT": 1797538500,
+    "RENDERUSDT": 1797538500,
+    "FETUSDT": 1797538500,
+    "ARBUSDT": 1797538500
   },
   "last_prices": {
-    "NEARUSDT": 2.327,
-    "INJUSDT": 5.01,
-    "RENDERUSDT": 1.046,
-    "FETUSDT": 0.0903,
-    "ARBUSDT": 0.10501
+    "NEARUSDT": 2.326,
+    "INJUSDT": 4.997,
+    "RENDERUSDT": 1.062,
+    "FETUSDT": 0.0921,
+    "ARBUSDT": 0.10662
   },
   "errors": {},
   "events": [
-    "2026-12-11 05:18:25 WIB  SKIP long ARBUSDT LL RSI 45.66 not < 32",
-    "2026-12-11 05:18:25 WIB  SKIP long ARBUSDT LL RSI 35.69 not < 32",
     "2026-12-11 18:38:28 WIB  SKIP long NEARUSDT LL RSI 51.24 not < 32",
     "2026-12-11 18:38:28 WIB  SKIP long NEARUSDT LL RSI 50.74 not < 32",
     "2026-12-11 18:38:28 WIB  SKIP long NEARUSDT LL RSI 45.60 not < 32",
@@ -2446,15 +2463,17 @@
     "2026-12-17 23:26:37 WIB  CLOSE short FETUSDT LL @ 0.090300 pnl=-10.41",
     "2026-12-17 23:26:37 WIB  SKIP long FETUSDT LL RSI 75.34 not < 32",
     "2026-12-17 23:26:37 WIB  OPEN short ARBUSDT HH @ 0.107330 RSI 85.24 > 68",
-    "2026-12-17 23:26:37 WIB  CLOSE short ARBUSDT TP @ 0.105720 pnl=2.84"
+    "2026-12-17 23:26:37 WIB  CLOSE short ARBUSDT TP @ 0.105720 pnl=2.84",
+    "2026-12-18 03:43:42 WIB  CLOSE short INJUSDT TP @ 4.983115 pnl=2.84",
+    "2026-12-18 03:43:42 WIB  OPEN short FETUSDT HH @ 0.091600 RSI 75.97 > 68"
   ],
   "stats": {
-    "trades": 113,
-    "wins": 80,
+    "trades": 114,
+    "wins": 81,
     "losses": 33,
     "flats": 0,
-    "win_rate": 70.8,
+    "win_rate": 71.05,
     "open": 3,
-    "gross_pnl": -29.84503347
+    "gross_pnl": -27.00383347
   }
 }
