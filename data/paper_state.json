@@ -28,11 +28,11 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-12-23T09:09:26Z",
-  "last_run_at_wib": "2026-12-23 16:09:26 WIB",
-  "cash": 213.33089785,
-  "equity": 213.33089785,
-  "realized_pnl": 13.33089785,
+  "last_run_at": "2026-12-23T16:38:38Z",
+  "last_run_at_wib": "2026-12-23 23:38:38 WIB",
+  "cash": 216.16969785,
+  "equity": 216.16969785,
+  "realized_pnl": 16.16969785,
   "positions": {
     "NEARUSDT": null,
     "INJUSDT": null,
@@ -2681,34 +2681,43 @@
       "pnl_pct": 1.5,
       "fees": 0.1612,
       "tp": 0.080388
+    },
+    {
+      "id": 140,
+      "symbol": "FETUSDT",
+      "side": "long",
+      "entry": 0.07802,
+      "exit": 0.0791903,
+      "qty": 2563.4452704434757,
+      "notional": 200.0,
+      "entry_time": 1798036200,
+      "exit_time": 1798041600,
+      "entry_close_time": 1798037099999,
+      "exit_close_time": 1798042499999,
+      "entry_reason": "LL",
+      "exit_reason": "TP",
+      "pnl": 2.8388,
+      "pnl_pct": 1.5,
+      "fees": 0.1612,
+      "tp": 0.0791903
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1798015500,
-    "INJUSDT": 1798015500,
-    "RENDERUSDT": 1798015500,
-    "FETUSDT": 1798015500,
-    "ARBUSDT": 1798015500
+    "NEARUSDT": 1798042500,
+    "INJUSDT": 1798042500,
+    "RENDERUSDT": 1798042500,
+    "FETUSDT": 1798042500,
+    "ARBUSDT": 1798042500
   },
   "last_prices": {
-    "NEARUSDT": 2.16,
-    "INJUSDT": 4.941,
-    "RENDERUSDT": 1.006,
-    "FETUSDT": 0.08012,
-    "ARBUSDT": 0.10497
+    "NEARUSDT": 2.155,
+    "INJUSDT": 4.918,
+    "RENDERUSDT": 1.007,
+    "FETUSDT": 0.07903,
+    "ARBUSDT": 0.10465
   },
   "errors": {},
   "events": [
-    "2026-12-17 06:00:01 WIB  SKIP short FETUSDT HH RSI 38.77 not > 68",
-    "2026-12-17 06:00:01 WIB  SKIP long ARBUSDT LL RSI 35.88 not < 32",
-    "2026-12-17 06:00:01 WIB  SKIP long ARBUSDT LL RSI 45.72 not < 32",
-    "2026-12-17 06:00:01 WIB  SKIP short ARBUSDT HH RSI 37.78 not > 68",
-    "2026-12-17 06:00:01 WIB  SKIP long ARBUSDT LL RSI 44.06 not < 32",
-    "2026-12-17 06:00:01 WIB  SKIP short ARBUSDT HH RSI 50.81 not > 68",
-    "2026-12-17 06:00:01 WIB  SKIP short ARBUSDT HH RSI 51.63 not > 68",
-    "2026-12-17 10:11:11 WIB  OPEN short NEARUSDT HH @ 2.278000 RSI 70.46 > 68",
-    "2026-12-17 10:11:11 WIB  OPEN short RENDERUSDT HH @ 0.993000 RSI 69.94 > 68",
-    "2026-12-17 10:11:11 WIB  SKIP short FETUSDT HH RSI 51.70 not > 68",
     "2026-12-17 10:11:11 WIB  SKIP short ARBUSDT HH RSI 52.81 not > 68",
     "2026-12-17 10:11:11 WIB  SKIP short ARBUSDT HH RSI 52.93 not > 68",
     "2026-12-17 16:57:15 WIB  SKIP long ARBUSDT LL RSI 59.74 not < 32",
@@ -2898,15 +2907,25 @@
     "2026-12-23 16:09:26 WIB  SKIP long ARBUSDT LL RSI 45.38 not < 32",
     "2026-12-23 16:09:26 WIB  SKIP short ARBUSDT HH RSI 41.04 not > 68",
     "2026-12-23 16:09:26 WIB  SKIP long ARBUSDT LL RSI 44.32 not < 32",
-    "2026-12-23 16:09:26 WIB  SKIP long ARBUSDT LL RSI 50.34 not < 32"
+    "2026-12-23 16:09:26 WIB  SKIP long ARBUSDT LL RSI 50.34 not < 32",
+    "2026-12-23 23:38:38 WIB  SKIP short NEARUSDT HH RSI 44.56 not > 68",
+    "2026-12-23 23:38:38 WIB  SKIP long NEARUSDT LL RSI 41.20 not < 32",
+    "2026-12-23 23:38:38 WIB  SKIP short INJUSDT HH RSI 48.34 not > 68",
+    "2026-12-23 23:38:38 WIB  SKIP long INJUSDT LL RSI 39.72 not < 32",
+    "2026-12-23 23:38:38 WIB  SKIP short RENDERUSDT HH RSI 44.89 not > 68",
+    "2026-12-23 23:38:38 WIB  SKIP long RENDERUSDT LL RSI 40.93 not < 32",
+    "2026-12-23 23:38:38 WIB  OPEN long FETUSDT LL @ 0.078020 RSI 29.58 < 32",
+    "2026-12-23 23:38:38 WIB  CLOSE long FETUSDT TP @ 0.079190 pnl=2.84",
+    "2026-12-23 23:38:38 WIB  SKIP short ARBUSDT HH RSI 53.81 not > 68",
+    "2026-12-23 23:38:38 WIB  SKIP long ARBUSDT LL RSI 37.09 not < 32"
   ],
   "stats": {
-    "trades": 139,
-    "wins": 103,
+    "trades": 140,
+    "wins": 104,
     "losses": 36,
     "flats": 0,
-    "win_rate": 74.1,
+    "win_rate": 74.29,
     "open": 0,
-    "gross_pnl": 13.33089785
+    "gross_pnl": 16.16969785
   }
 }
