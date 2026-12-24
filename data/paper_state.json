@@ -28,8 +28,8 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-12-23T21:36:39Z",
-  "last_run_at_wib": "2026-12-24 04:36:39 WIB",
+  "last_run_at": "2026-12-24T01:55:00Z",
+  "last_run_at_wib": "2026-12-24 08:55:00 WIB",
   "cash": 219.01089785,
   "equity": 219.01089785,
   "realized_pnl": 19.01089785,
@@ -2722,24 +2722,21 @@
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1798060500,
-    "INJUSDT": 1798060500,
-    "RENDERUSDT": 1798060500,
-    "FETUSDT": 1798060500,
-    "ARBUSDT": 1798060500
+    "NEARUSDT": 1798075800,
+    "INJUSDT": 1798075800,
+    "RENDERUSDT": 1798075800,
+    "FETUSDT": 1798075800,
+    "ARBUSDT": 1798075800
   },
   "last_prices": {
-    "NEARUSDT": 2.201,
-    "INJUSDT": 4.946,
-    "RENDERUSDT": 1.021,
-    "FETUSDT": 0.07976,
-    "ARBUSDT": 0.10654
+    "NEARUSDT": 2.202,
+    "INJUSDT": 4.98,
+    "RENDERUSDT": 1.03,
+    "FETUSDT": 0.08026,
+    "ARBUSDT": 0.10642
   },
   "errors": {},
   "events": [
-    "2026-12-17 23:26:37 WIB  CLOSE short ARBUSDT TP @ 0.105720 pnl=2.84",
-    "2026-12-18 03:43:42 WIB  CLOSE short INJUSDT TP @ 4.983115 pnl=2.84",
-    "2026-12-18 03:43:42 WIB  OPEN short FETUSDT HH @ 0.091600 RSI 75.97 > 68",
     "2026-12-18 06:56:43 WIB  CLOSE short NEARUSDT TP @ 2.243830 pnl=2.84",
     "2026-12-18 06:56:43 WIB  REVERSE OPEN long NEARUSDT LL @ 2.239000 RSI 25.64 < 32",
     "2026-12-18 06:56:43 WIB  OPEN long INJUSDT LL @ 4.748000 RSI 15.81 < 32",
@@ -2936,7 +2933,10 @@
     "2026-12-24 04:36:39 WIB  SKIP short FETUSDT HH RSI 53.21 not > 68",
     "2026-12-24 04:36:39 WIB  SKIP short ARBUSDT HH RSI 66.46 not > 68",
     "2026-12-24 04:36:39 WIB  OPEN short ARBUSDT HH @ 0.108670 RSI 77.10 > 68",
-    "2026-12-24 04:36:39 WIB  CLOSE short ARBUSDT TP @ 0.107040 pnl=2.84"
+    "2026-12-24 04:36:39 WIB  CLOSE short ARBUSDT TP @ 0.107040 pnl=2.84",
+    "2026-12-24 08:55:00 WIB  SKIP long NEARUSDT LL RSI 61.10 not < 32",
+    "2026-12-24 08:55:00 WIB  SKIP long FETUSDT LL RSI 56.86 not < 32",
+    "2026-12-24 08:55:00 WIB  SKIP long ARBUSDT LL RSI 62.35 not < 32"
   ],
   "stats": {
     "trades": 141,
