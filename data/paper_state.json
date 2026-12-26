@@ -28,8 +28,8 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-12-26T13:47:25Z",
-  "last_run_at_wib": "2026-12-26 20:47:25 WIB",
+  "last_run_at": "2026-12-26T18:29:38Z",
+  "last_run_at_wib": "2026-12-27 01:29:38 WIB",
   "cash": 220.92165313,
   "equity": 220.92165313,
   "realized_pnl": 20.92165313,
@@ -2798,22 +2798,21 @@
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1798291800,
-    "INJUSDT": 1798291800,
-    "RENDERUSDT": 1798291800,
-    "FETUSDT": 1798291800,
-    "ARBUSDT": 1798291800
+    "NEARUSDT": 1798308000,
+    "INJUSDT": 1798308000,
+    "RENDERUSDT": 1798308000,
+    "FETUSDT": 1798308000,
+    "ARBUSDT": 1798308000
   },
   "last_prices": {
     "NEARUSDT": 2.225,
-    "INJUSDT": 5.129,
-    "RENDERUSDT": 1.024,
-    "FETUSDT": 0.07991,
-    "ARBUSDT": 0.10642
+    "INJUSDT": 5.152,
+    "RENDERUSDT": 1.019,
+    "FETUSDT": 0.07954,
+    "ARBUSDT": 0.1056
   },
   "errors": {},
   "events": [
-    "2026-12-19 17:39:20 WIB  SKIP short FETUSDT HH RSI 52.89 not > 68",
     "2026-12-19 22:36:55 WIB  CLOSE short NEARUSDT TP @ 2.392565 pnl=2.84",
     "2026-12-19 22:36:55 WIB  SKIP short RENDERUSDT HH RSI 47.63 not > 68",
     "2026-12-19 22:36:55 WIB  SKIP long FETUSDT LL RSI 49.38 not < 32",
@@ -3012,7 +3011,8 @@
     "2026-12-26 20:47:25 WIB  SKIP long INJUSDT LL RSI 62.12 not < 32",
     "2026-12-26 20:47:25 WIB  SKIP long INJUSDT LL RSI 41.30 not < 32",
     "2026-12-26 20:47:25 WIB  SKIP long INJUSDT LL RSI 43.08 not < 32",
-    "2026-12-26 20:47:25 WIB  SKIP long ARBUSDT LL RSI 53.18 not < 32"
+    "2026-12-26 20:47:25 WIB  SKIP long ARBUSDT LL RSI 53.18 not < 32",
+    "2026-12-27 01:29:38 WIB  SKIP long INJUSDT LL RSI 45.22 not < 32"
   ],
   "stats": {
     "trades": 145,
