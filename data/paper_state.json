@@ -28,11 +28,11 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-12-26T00:38:56Z",
-  "last_run_at_wib": "2026-12-26 07:38:56 WIB",
-  "cash": 218.08045313,
-  "equity": 218.08045313,
-  "realized_pnl": 18.08045313,
+  "last_run_at": "2026-12-26T06:42:55Z",
+  "last_run_at_wib": "2026-12-26 13:42:55 WIB",
+  "cash": 220.92165313,
+  "equity": 220.92165313,
+  "realized_pnl": 20.92165313,
   "positions": {
     "NEARUSDT": null,
     "INJUSDT": null,
@@ -2776,35 +2776,43 @@
       "pnl_pct": -1.762762,
       "fees": 0.16141021,
       "tp": 0.1072862
+    },
+    {
+      "id": 145,
+      "symbol": "NEARUSDT",
+      "side": "short",
+      "entry": 2.285,
+      "exit": 2.250725,
+      "qty": 87.527352297593,
+      "notional": 200.0,
+      "entry_time": 1798247700,
+      "exit_time": 1798256700,
+      "entry_close_time": 1798248599999,
+      "exit_close_time": 1798257599999,
+      "entry_reason": "HH",
+      "exit_reason": "TP",
+      "pnl": 2.8412,
+      "pnl_pct": 1.5,
+      "fees": 0.1588,
+      "tp": 2.250725
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1798244100,
-    "INJUSDT": 1798244100,
-    "RENDERUSDT": 1798244100,
-    "FETUSDT": 1798244100,
-    "ARBUSDT": 1798244100
+    "NEARUSDT": 1798265700,
+    "INJUSDT": 1798265700,
+    "RENDERUSDT": 1798265700,
+    "FETUSDT": 1798265700,
+    "ARBUSDT": 1798265700
   },
   "last_prices": {
-    "NEARUSDT": 2.251,
-    "INJUSDT": 5.27,
-    "RENDERUSDT": 1.049,
-    "FETUSDT": 0.08141,
-    "ARBUSDT": 0.10804
+    "NEARUSDT": 2.269,
+    "INJUSDT": 5.199,
+    "RENDERUSDT": 1.033,
+    "FETUSDT": 0.08023,
+    "ARBUSDT": 0.10723
   },
   "errors": {},
   "events": [
-    "2026-12-19 07:03:48 WIB  SKIP short RENDERUSDT HH RSI 48.83 not > 68",
-    "2026-12-19 07:03:48 WIB  SKIP short RENDERUSDT HH RSI 55.12 not > 68",
-    "2026-12-19 07:03:48 WIB  SKIP long FETUSDT LL RSI 47.64 not < 32",
-    "2026-12-19 07:03:48 WIB  OPEN short ARBUSDT HH @ 0.110370 RSI 73.53 > 68",
-    "2026-12-19 07:03:48 WIB  CLOSE short ARBUSDT TP @ 0.108714 pnl=2.84",
-    "2026-12-19 11:59:50 WIB  OPEN short NEARUSDT HH @ 2.429000 RSI 78.27 > 68",
-    "2026-12-19 11:59:50 WIB  SKIP long FETUSDT LL RSI 35.24 not < 32",
-    "2026-12-19 11:59:50 WIB  SKIP short FETUSDT HH RSI 60.98 not > 68",
-    "2026-12-19 11:59:50 WIB  SKIP short FETUSDT HH RSI 55.57 not > 68",
-    "2026-12-19 11:59:50 WIB  SKIP long FETUSDT LL RSI 54.73 not < 32",
-    "2026-12-19 11:59:50 WIB  SKIP short FETUSDT HH RSI 60.53 not > 68",
     "2026-12-19 11:59:50 WIB  SKIP long ARBUSDT LL RSI 63.90 not < 32",
     "2026-12-19 11:59:50 WIB  SKIP short ARBUSDT HH RSI 63.60 not > 68",
     "2026-12-19 17:39:20 WIB  SKIP short INJUSDT HH RSI 54.01 not > 68",
@@ -2993,15 +3001,26 @@
     "2026-12-26 07:38:56 WIB  SKIP long NEARUSDT LL RSI 56.30 not < 32",
     "2026-12-26 07:38:56 WIB  SKIP short NEARUSDT HH RSI 60.02 not > 68",
     "2026-12-26 07:38:56 WIB  SKIP long RENDERUSDT LL RSI 58.05 not < 32",
-    "2026-12-26 07:38:56 WIB  SKIP long ARBUSDT LL RSI 62.12 not < 32"
+    "2026-12-26 07:38:56 WIB  SKIP long ARBUSDT LL RSI 62.12 not < 32",
+    "2026-12-26 13:42:55 WIB  OPEN short NEARUSDT HH @ 2.285000 RSI 68.22 > 68",
+    "2026-12-26 13:42:55 WIB  CLOSE short NEARUSDT TP @ 2.250725 pnl=2.84",
+    "2026-12-26 13:42:55 WIB  SKIP long NEARUSDT LL RSI 45.83 not < 32",
+    "2026-12-26 13:42:55 WIB  SKIP long NEARUSDT LL RSI 49.30 not < 32",
+    "2026-12-26 13:42:55 WIB  SKIP short INJUSDT HH RSI 47.65 not > 68",
+    "2026-12-26 13:42:55 WIB  SKIP short FETUSDT HH RSI 45.85 not > 68",
+    "2026-12-26 13:42:55 WIB  SKIP long FETUSDT LL RSI 36.34 not < 32",
+    "2026-12-26 13:42:55 WIB  SKIP long FETUSDT LL RSI 41.51 not < 32",
+    "2026-12-26 13:42:55 WIB  SKIP short ARBUSDT HH RSI 53.74 not > 68",
+    "2026-12-26 13:42:55 WIB  SKIP long ARBUSDT LL RSI 43.00 not < 32",
+    "2026-12-26 13:42:55 WIB  SKIP long ARBUSDT LL RSI 48.13 not < 32"
   ],
   "stats": {
-    "trades": 144,
-    "wins": 106,
+    "trades": 145,
+    "wins": 107,
     "losses": 38,
     "flats": 0,
-    "win_rate": 73.61,
+    "win_rate": 73.79,
     "open": 0,
-    "gross_pnl": 18.08045313
+    "gross_pnl": 20.92165313
   }
 }
