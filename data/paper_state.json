@@ -28,14 +28,28 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2026-12-30T01:23:06Z",
-  "last_run_at_wib": "2026-12-30 08:23:06 WIB",
+  "last_run_at": "2026-12-30T08:17:34Z",
+  "last_run_at_wib": "2026-12-30 15:17:34 WIB",
   "cash": 247.23096696,
-  "equity": 247.23096696,
+  "equity": 243.77991662,
   "realized_pnl": 47.23096696,
   "positions": {
     "NEARUSDT": null,
-    "INJUSDT": null,
+    "INJUSDT": {
+      "symbol": "INJUSDT",
+      "side": "short",
+      "entry": 5.046,
+      "qty": 39.63535473642489,
+      "notional": 200.0,
+      "entry_fee": 0.08,
+      "entry_time": 1798606800,
+      "entry_close_time": 1798607699999,
+      "entry_reason": "HH",
+      "tp": 4.9703100000000004,
+      "pivot_time": 1798606800,
+      "pivot_price": 5.054,
+      "entry_rsi": 71.5117
+    },
     "RENDERUSDT": null,
     "FETUSDT": null,
     "ARBUSDT": null
@@ -3045,32 +3059,21 @@
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1798592400,
-    "INJUSDT": 1798592400,
-    "RENDERUSDT": 1798592400,
-    "FETUSDT": 1798592400,
-    "ARBUSDT": 1798592400
+    "NEARUSDT": 1798617600,
+    "INJUSDT": 1798617600,
+    "RENDERUSDT": 1798617600,
+    "FETUSDT": 1798617600,
+    "ARBUSDT": 1798617600
   },
   "last_prices": {
-    "NEARUSDT": 2.326,
-    "INJUSDT": 4.945,
-    "RENDERUSDT": 0.979,
-    "FETUSDT": 0.07289,
-    "ARBUSDT": 0.09428
+    "NEARUSDT": 2.362,
+    "INJUSDT": 5.129,
+    "RENDERUSDT": 0.999,
+    "FETUSDT": 0.0746,
+    "ARBUSDT": 0.09587
   },
   "errors": {},
   "events": [
-    "2026-12-22 16:53:40 WIB  SKIP short INJUSDT HH RSI 64.84 not > 68",
-    "2026-12-22 16:53:40 WIB  SKIP long RENDERUSDT LL RSI 50.64 not < 32",
-    "2026-12-22 16:53:40 WIB  CLOSE short FETUSDT TP @ 0.079785 pnl=2.84",
-    "2026-12-22 16:53:40 WIB  SKIP long FETUSDT LL RSI 48.37 not < 32",
-    "2026-12-22 16:53:40 WIB  SKIP short FETUSDT HH RSI 53.40 not > 68",
-    "2026-12-22 16:53:40 WIB  SKIP short FETUSDT HH RSI 48.71 not > 68",
-    "2026-12-22 16:53:40 WIB  SKIP long ARBUSDT LL RSI 48.78 not < 32",
-    "2026-12-23 00:24:54 WIB  SKIP short NEARUSDT HH RSI 46.87 not > 68",
-    "2026-12-23 00:24:54 WIB  OPEN long NEARUSDT LL @ 2.054000 RSI 26.37 < 32",
-    "2026-12-23 00:24:54 WIB  SKIP short INJUSDT HH RSI 51.42 not > 68",
-    "2026-12-23 00:24:54 WIB  SKIP long INJUSDT LL RSI 46.19 not < 32",
     "2026-12-23 00:24:54 WIB  SKIP long RENDERUSDT LL RSI 51.95 not < 32",
     "2026-12-23 00:24:54 WIB  SKIP long FETUSDT LL RSI 51.36 not < 32",
     "2026-12-23 00:24:54 WIB  SKIP long FETUSDT LL RSI 36.63 not < 32",
@@ -3259,7 +3262,18 @@
     "2026-12-30 08:23:06 WIB  CLOSE short NEARUSDT TP @ 2.315735 pnl=2.84",
     "2026-12-30 08:23:06 WIB  SKIP long INJUSDT LL RSI 54.29 not < 32",
     "2026-12-30 08:23:06 WIB  SKIP long RENDERUSDT LL RSI 57.92 not < 32",
-    "2026-12-30 08:23:06 WIB  SKIP long ARBUSDT LL RSI 48.66 not < 32"
+    "2026-12-30 08:23:06 WIB  SKIP long ARBUSDT LL RSI 48.66 not < 32",
+    "2026-12-30 15:17:34 WIB  SKIP long NEARUSDT LL RSI 68.39 not < 32",
+    "2026-12-30 15:17:34 WIB  SKIP long NEARUSDT LL RSI 39.66 not < 32",
+    "2026-12-30 15:17:34 WIB  SKIP long NEARUSDT LL RSI 51.94 not < 32",
+    "2026-12-30 15:17:34 WIB  SKIP short NEARUSDT HH RSI 62.25 not > 68",
+    "2026-12-30 15:17:34 WIB  SKIP short NEARUSDT HH RSI 64.87 not > 68",
+    "2026-12-30 15:17:34 WIB  SKIP short NEARUSDT HH RSI 58.57 not > 68",
+    "2026-12-30 15:17:34 WIB  SKIP long NEARUSDT LL RSI 64.04 not < 32",
+    "2026-12-30 15:17:34 WIB  OPEN short INJUSDT HH @ 5.046000 RSI 71.51 > 68",
+    "2026-12-30 15:17:34 WIB  SKIP long FETUSDT LL RSI 51.25 not < 32",
+    "2026-12-30 15:17:34 WIB  SKIP short FETUSDT HH RSI 53.61 not > 68",
+    "2026-12-30 15:17:34 WIB  SKIP short ARBUSDT HH RSI 51.30 not > 68"
   ],
   "stats": {
     "trades": 158,
@@ -3267,7 +3281,7 @@
     "losses": 40,
     "flats": 0,
     "win_rate": 74.68,
-    "open": 0,
+    "open": 1,
     "gross_pnl": 47.23096696
   }
 }
