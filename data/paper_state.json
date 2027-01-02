@@ -28,26 +28,26 @@
   "data_note": "USD-M klines from www.binance.com.",
   "started_at": "2026-11-25T10:46:29Z",
   "started_at_wib": "2026-11-25 17:46:29 WIB",
-  "last_run_at": "2027-01-02T00:55:47Z",
-  "last_run_at_wib": "2027-01-02 07:55:47 WIB",
-  "cash": 248.95780574,
-  "equity": 206.32299336,
-  "realized_pnl": 48.95780574,
+  "last_run_at": "2027-01-02T07:37:05Z",
+  "last_run_at_wib": "2027-01-02 14:37:05 WIB",
+  "cash": 249.87928951,
+  "equity": 208.06699267,
+  "realized_pnl": 49.87928951,
   "positions": {
     "NEARUSDT": {
       "symbol": "NEARUSDT",
       "side": "long",
-      "entry": 2.588,
-      "qty": 77.27975270479135,
+      "entry": 2.482,
+      "qty": 80.58017727639,
       "notional": 200.0,
       "entry_fee": 0.08,
-      "entry_time": 1798839000,
-      "entry_close_time": 1798839899999,
+      "entry_time": 1798866900,
+      "entry_close_time": 1798867799999,
       "entry_reason": "LL",
-      "tp": 2.62682,
-      "pivot_time": 1798839000,
-      "pivot_price": 2.569,
-      "entry_rsi": 29.2284
+      "tp": 2.51923,
+      "pivot_time": 1798866900,
+      "pivot_price": 2.471,
+      "entry_rsi": 28.0075
     },
     "INJUSDT": {
       "symbol": "INJUSDT",
@@ -3397,29 +3397,43 @@
       "pnl_pct": -0.919992,
       "fees": 0.15926401,
       "tp": 0.0981911
+    },
+    {
+      "id": 174,
+      "symbol": "NEARUSDT",
+      "side": "long",
+      "entry": 2.588,
+      "exit": 2.602,
+      "qty": 77.27975270479135,
+      "notional": 200.0,
+      "entry_time": 1798839000,
+      "exit_time": 1798851600,
+      "entry_close_time": 1798839899999,
+      "exit_close_time": 1798852499999,
+      "entry_reason": "LL",
+      "exit_reason": "HH",
+      "pnl": 0.92148377,
+      "pnl_pct": 0.540958,
+      "fees": 0.16043277,
+      "tp": 2.62682
     }
   ],
   "last_processed": {
-    "NEARUSDT": 1798849800,
-    "INJUSDT": 1798849800,
-    "RENDERUSDT": 1798849800,
-    "FETUSDT": 1798849800,
-    "ARBUSDT": 1798849800
+    "NEARUSDT": 1798874100,
+    "INJUSDT": 1798874100,
+    "RENDERUSDT": 1798874100,
+    "FETUSDT": 1798874100,
+    "ARBUSDT": 1798874100
   },
   "last_prices": {
-    "NEARUSDT": 2.531,
-    "INJUSDT": 4.678,
-    "RENDERUSDT": 0.942,
-    "FETUSDT": 0.06798,
-    "ARBUSDT": 0.08798
+    "NEARUSDT": 2.466,
+    "INJUSDT": 4.638,
+    "RENDERUSDT": 0.949,
+    "FETUSDT": 0.06787,
+    "ARBUSDT": 0.08715
   },
   "errors": {},
   "events": [
-    "2026-12-25 14:45:14 WIB  SKIP short ARBUSDT HH RSI 45.84 not > 68",
-    "2026-12-25 22:16:18 WIB  SKIP short NEARUSDT HH RSI 46.31 not > 68",
-    "2026-12-25 22:16:18 WIB  SKIP long NEARUSDT LL RSI 36.04 not < 32",
-    "2026-12-25 22:16:18 WIB  SKIP short INJUSDT HH RSI 41.20 not > 68",
-    "2026-12-25 22:16:18 WIB  SKIP short RENDERUSDT HH RSI 40.46 not > 68",
     "2026-12-25 22:16:18 WIB  SKIP short FETUSDT HH RSI 50.83 not > 68",
     "2026-12-25 22:16:18 WIB  SKIP long FETUSDT LL RSI 32.06 not < 32",
     "2026-12-25 22:16:18 WIB  SKIP short ARBUSDT HH RSI 56.52 not > 68",
@@ -3614,15 +3628,20 @@
     "2027-01-02 07:55:47 WIB  OPEN long RENDERUSDT LL @ 0.982000 RSI 31.64 < 32",
     "2027-01-02 07:55:47 WIB  SKIP short FETUSDT HH RSI 50.95 not > 68",
     "2027-01-02 07:55:47 WIB  OPEN long FETUSDT LL @ 0.070890 RSI 29.52 < 32",
-    "2027-01-02 07:55:47 WIB  OPEN long ARBUSDT LL @ 0.092400 RSI 25.57 < 32"
+    "2027-01-02 07:55:47 WIB  OPEN long ARBUSDT LL @ 0.092400 RSI 25.57 < 32",
+    "2027-01-02 14:37:05 WIB  CLOSE long NEARUSDT HH @ 2.602000 pnl=0.92",
+    "2027-01-02 14:37:05 WIB  SKIP short NEARUSDT HH RSI 49.18 not > 68",
+    "2027-01-02 14:37:05 WIB  SKIP long NEARUSDT LL RSI 35.26 not < 32",
+    "2027-01-02 14:37:05 WIB  SKIP short NEARUSDT HH RSI 36.62 not > 68",
+    "2027-01-02 14:37:05 WIB  OPEN long NEARUSDT LL @ 2.482000 RSI 28.01 < 32"
   ],
   "stats": {
-    "trades": 173,
-    "wins": 126,
+    "trades": 174,
+    "wins": 127,
     "losses": 47,
     "flats": 0,
-    "win_rate": 72.83,
+    "win_rate": 72.99,
     "open": 5,
-    "gross_pnl": 48.95780574
+    "gross_pnl": 49.87928951
   }
 }
